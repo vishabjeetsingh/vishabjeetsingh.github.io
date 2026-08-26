@@ -3,31 +3,69 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vishabjeet Singh | Applied Mechanics</title>
+    <title>Vishabjeet Singh | IIT Delhi</title>
     <style>
-        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 40px auto; max-width: 800px; padding: 0 20px; color: #333; }
-        h1 { color: #2c3e50; border-bottom: 2px solid #eee; padding-bottom: 10px; }
-        h2 { color: #34495e; }
-        .contact-info { margin-bottom: 30px; font-style: italic; color: #666; }
+        /* General Page Settings */
+        body { font-family: 'Times New Roman', Times, serif; margin: 0; padding: 0; background-color: #ffffff; color: #111; }
+        
+        /* Top Maroon Navigation Bar */
+        nav { background-color: #800000; color: white; display: flex; justify-content: space-between; padding: 15px 30px; align-items: center; font-family: Arial, sans-serif;}
+        nav a { color: white; text-decoration: none; margin-left: 20px; font-size: 15px; }
+        nav a:hover { text-decoration: underline; }
+        .nav-brand { font-weight: bold; font-size: 18px; }
+        
+        /* Main Content Area */
+        .container { max-width: 950px; margin: 50px auto; text-align: center; padding: 0 20px; }
+        h1 { color: #800000; font-size: 36px; margin-bottom: 20px; font-style: italic; font-weight: bold; }
+        h2 { color: #333; font-size: 24px; margin-bottom: 30px; font-weight: normal; }
+        p { font-size: 17px; line-height: 1.6; text-align: justify; margin-bottom: 40px; }
+        
+        /* Maroon Buttons */
+        .btn { background-color: #800000; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px; font-family: Arial, sans-serif; display: inline-block; margin: 10px; font-size: 14px;}
+        .btn:hover { background-color: #5a0000; }
+        
+        /* Light Gray Footer */
+        footer { background-color: #f1f1f1; padding: 30px; display: flex; justify-content: space-between; font-size: 13px; margin-top: 50px; border-top: 1px solid #ddd; font-family: Arial, sans-serif; text-align: left; }
+        .footer-col { width: 30%; }
     </style>
 </head>
 <body>
-    <h1>Vishabjeet Singh</h1>
-    <div class="contact-info">
-        PhD Researcher, Applied Mechanics | Indian Institute of Technology Delhi
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="nav-brand">Vishabjeet Singh @ IIT Delhi</div>
+        <div>
+            <a href="#">Home</a>
+            <a href="#">Research</a>
+            <a href="#">Publications</a>
+            <a href="#">Teaching</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <h1>Welcome to the academic portfolio of Vishabjeet Singh!</h1>
+        <h2>Computational Mechanics & Crystal Plasticity</h2>
+        
+        <p>I am a PhD Researcher in the Department of Applied Mechanics at IIT Delhi, working broadly in computational mechanics. I develop advanced Smoothed Particle Hydrodynamics (SPH) and Total Lagrangian SPH-based methods to model finite deformation and fourth-order phase-field fracture. My research combines intense parallel computing in C (OpenMP) and mathematical modeling to improve theoretical formulations in continuum mechanics.</p>
+        
+        <a href="#" class="btn">Know more about my research</a>
+        <a href="#" class="btn">Contact Me</a>
     </div>
 
-    <h2>About Me</h2>
-    <p>I am a computational mechanics researcher focusing on the development and implementation of advanced particle methods.</p>
+    <!-- Footer -->
+    <footer>
+        <div class="footer-col">
+            <strong>Office:</strong><br>
+            Department of Applied Mechanics<br>
+            Indian Institute of Technology Delhi<br>
+            Hauz Khas, New Delhi 110016, India
+        </div>
+        <div class="footer-col">
+            <strong>Contact:</strong><br>
+            Email: your.email@mech.iitd.ac.in<br>
+        </div>
+    </footer>
 
-    <h2>Research Interests</h2>
-    <ul>
-        <li>Smoothed Particle Hydrodynamics (SPH) & Total Lagrangian SPH</li>
-        <li>Crystal Plasticity Theory & Finite Deformation</li>
-        <li>Fourth-Order Phase-Field Fracture Modeling</li>
-    </ul>
-
-    <h2>Technical Expertise</h2>
-    <p>Parallel computing in C (OpenMP), simulation and data visualization in MATLAB, and document preparation using LaTeX.</p>
 </body>
 </html>
