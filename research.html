@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research | Vishabjeet Singh | IIT Delhi</title>
+    <style>
+        /* General Page Settings */
+        body { font-family: 'Times New Roman', Times, serif; margin: 0; padding: 0; background-color: #ffffff; color: #111; display: flex; flex-direction: column; min-height: 100vh; }
+        
+        /* Top Maroon Navigation Bar */
+        nav { background-color: #800000; color: white; display: flex; justify-content: space-between; padding: 15px 30px; align-items: center; font-family: Arial, sans-serif;}
+        nav a { color: white; text-decoration: none; margin-left: 20px; font-size: 15px; }
+        nav a:hover { text-decoration: underline; }
+        .nav-brand { font-weight: bold; font-size: 18px; }
+        
+        /* Main Content Area */
+        .container { max-width: 950px; margin: 50px auto; padding: 0 20px; line-height: 1.6; }
+        h1 { color: #800000; font-size: 30px; margin-bottom: 20px; font-weight: bold; border-bottom: 2px solid #800000; padding-bottom: 10px; }
+        h2 { color: #333; font-size: 20px; margin-top: 30px; margin-bottom: 15px; font-weight: bold; }
+        p { font-size: 17px; text-align: justify; margin-bottom: 20px; }
+        ul { font-size: 17px; margin-bottom: 20px; line-height: 1.6; }
+        
+        /* Light Gray Footer */
+        footer { background-color: #f1f1f1; padding: 30px; display: flex; justify-content: space-between; font-size: 13px; margin-top: auto; border-top: 1px solid #ddd; font-family: Arial, sans-serif; text-align: left; }
+        .footer-col { width: 30%; }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="nav-brand">Vishabjeet Singh @ IIT Delhi</div>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="research.html">Research</a>
+            <a href="publications.html">Publications</a>
+            <a href="#">Teaching</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <h1>Research Overview</h1>
+        
+        <p>My doctoral research in the Department of Applied Mechanics at IIT Delhi focuses on advancing computational mechanics frameworks to accurately model complex material behaviors, finite deformations, and failure mechanisms.</p>
+        
+        <h2>Core Research Areas</h2>
+        <ul>
+            <li><strong>Smoothed Particle Hydrodynamics (SPH):</strong> Developing and optimizing mesh-free methods for large deformation and fracture problems.</li>
+            <li><strong>Total Lagrangian SPH (TLSPH):</strong> Enhancing theoretical formulations and numerical stability for solid mechanics applications.</li>
+            <li><strong>Crystal Plasticity:</strong> Modeling and analysis of crystal plasticity within a TLSPH framework for finite deformation.</li>
+            <li><strong>Fracture Mechanics:</strong> Implementing fourth-order phase-field integrated Eulerian SPH to model dynamic brittle fracture.</li>
+            <li><strong>High-Performance Computing:</strong> Writing intensive parallel algorithms in C using OpenMP to accelerate complex continuum mechanics simulations.</li>
+        </ul>
+
+        <h2>Current Projects</h2>
+        <p>I am currently finalizing my manuscript, <em>"Crystal Plasticity with Total Lagrangian SPH Framework for Finite Deformation"</em>, which I will be presenting at the WCCM-ECCOMAS 2026 conference in Munich. This work addresses fundamental challenges in utilizing staggered schemes for complex continuum mechanics formulations, heavily leveraging biharmonic operators and first Piola-Kirchhoff (PK1) stress tensors to ensure numerical accuracy and stability.</p>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-col">
+            <strong>Office:</strong><br>
+            Block IV, 3rd Floor, RS 4<br>
+            Department of Applied Mechanics<br>
+            Indian Institute of Technology Delhi<br>
+            New Delhi 110016, India
+        </div>
+        <div class="footer-col">
+            <strong>Contact:</strong><br>
+            Email: amz238675@iitd.ac.in<br>
+        </div>
+    </footer>
+
+</body>
+</html>
