@@ -6,7 +6,7 @@
     <title>Vishabjeet Singh | IIT Delhi</title>
     <style>
         /* General Page Settings */
-        body { font-family: 'Times New Roman', Times, serif; margin: 0; padding: 0; background-color: #ffffff; color: #111; }
+        body { font-family: 'Times New Roman', Times, serif; margin: 0; padding: 0; background-color: #ffffff; color: #111; display: flex; flex-direction: column; min-height: 100vh; }
         
         /* Top Maroon Navigation Bar */
         nav { background-color: #800000; color: white; display: flex; justify-content: space-between; padding: 15px 30px; align-items: center; font-family: Arial, sans-serif;}
@@ -15,41 +15,45 @@
         .nav-brand { font-weight: bold; font-size: 18px; }
         
         /* Main Content Area */
-        .container { max-width: 950px; margin: 50px auto; text-align: center; padding: 0 20px; }
+        .container { max-width: 950px; margin: 50px auto; text-align: center; padding: 0 20px; display: flex; flex-direction: column; flex-grow: 1; }
         h1 { color: #800000; font-size: 36px; margin-bottom: 20px; font-style: italic; font-weight: bold; }
         h2 { color: #333; font-size: 24px; margin-bottom: 30px; font-weight: normal; }
         p { font-size: 17px; line-height: 1.6; text-align: justify; margin-bottom: 40px; }
         
-        /* Maroon Buttons */
+        /* Buttons Anchored to Bottom */
+        .button-container { margin-top: auto; margin-bottom: 20px; }
         .btn { background-color: #800000; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px; font-family: Arial, sans-serif; display: inline-block; margin: 10px; font-size: 14px;}
         .btn:hover { background-color: #5a0000; }
         
         /* Light Gray Footer */
-        footer { background-color: #f1f1f1; padding: 30px; display: flex; justify-content: space-between; font-size: 13px; margin-top: 50px; border-top: 1px solid #ddd; font-family: Arial, sans-serif; text-align: left; }
+        footer { background-color: #f1f1f1; padding: 30px; display: flex; justify-content: space-between; font-size: 13px; border-top: 1px solid #ddd; font-family: Arial, sans-serif; text-align: left; }
         .footer-col { width: 30%; }
     </style>
 </head>
 <body>
 
     <!-- Navigation Bar -->
-<nav>
-    <div class="nav-brand">Vishabjeet Singh @ IIT Delhi</div>
-    <div>
-        <a href="index.html">Home</a>
-        <a href="research.html">Research</a>
-        <a href="publications.html">Publications</a>
-    </div>
-</nav>
+    <nav>
+        <div class="nav-brand">Vishabjeet Singh @ IIT Delhi</div>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="research.html">Research</a>
+            <a href="publications.html">Publications</a>
+        </div>
+    </nav>
 
     <!-- Main Content -->
     <div class="container">
         <h1>Welcome to the academic portfolio of Vishabjeet Singh!</h1>
         <h2>Computational Mechanics & Crystal Plasticity</h2>
         
-        <p>I am a PhD Researcher in the Department of Applied Mechanics at IIT Delhi, working broadly in computational mechanics. I develop advanced Smoothed Particle Hydrodynamics (SPH) and Total Lagrangian SPH-based methods to model finite deformation and fourth-order phase-field fracture. My research combines intense parallel computing in C (OpenMP) and mathematical modeling to improve theoretical formulations in continuum mechanics.</p>
+        <p>I am a PhD Researcher in the Department of Applied Mechanics at IIT Delhi, specializing in computational fracture mechanics. I have a strong background in the Finite Element Method (FEM) from my M.Tech, and I am currently advancing my research using a meshless method called Smoothed Particle Hydrodynamics (SPH). I focus on modeling finite deformation and fourth-order phase-field fracture, combining intense parallel computing in C (OpenMP) and mathematical modeling to improve theoretical formulations in continuum mechanics.</p>
         
-        <a href="#" class="btn">Know more about my research</a>
-        <a href="#" class="btn">Contact Me</a>
+        <!-- Button Container -->
+        <div class="button-container">
+            <a href="research.html" class="btn">Know more about my research</a>
+            <a href="mailto:amz238675@iitd.ac.in" class="btn">Contact Me</a>
+        </div>
     </div>
 
     <!-- Footer -->
