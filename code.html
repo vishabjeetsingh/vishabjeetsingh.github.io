@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Protected Code Page</title>
+</head>
+<body>
+
+    <!-- This content is hidden by default -->
+    <div id="secretContent" style="display:none;">
+        <h1>Protected Code</h1>
+        <p>Here is the code and information you wanted to hide.</p>
+        <!-- Add your code snippets here -->
+    </div>
+
+    <script>
+        // Prompt the user for a password
+        var password = prompt("Please enter the password to view this page:");
+        
+        // Check if the password is correct
+        if (password === "mysecretpassword") { // Replace with your actual password
+            document.getElementById("secretContent").style.display = "block";
+        } else {
+            alert("Incorrect password!");
+            window.location.href = "index.html"; // Redirects back to your home page
+        }
+    </script>
+
+</body>
+</html>
