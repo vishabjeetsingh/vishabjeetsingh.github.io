@@ -1,76 +1,215 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Research | Vishabjeet Singh | IIT Delhi</title>
-    <style>
-        /* General Page Settings */
-        body { font-family: 'Times New Roman', Times, serif; margin: 0; padding: 0; background-color: #ffffff; color: #111; display: flex; flex-direction: column; min-height: 100vh; }
-        
-        /* Top Maroon Navigation Bar */
-        nav { background-color: #800000; color: white; display: flex; justify-content: space-between; padding: 15px 30px; align-items: center; font-family: Arial, sans-serif;}
-        nav a { color: white; text-decoration: none; margin-left: 20px; font-size: 15px; }
-        nav a:hover { text-decoration: underline; }
-        .nav-brand { font-weight: bold; font-size: 18px; }
-        
-        /* Main Content Area */
-        .container { max-width: 950px; margin: 50px auto; padding: 0 20px; line-height: 1.6; }
-        h1 { color: #800000; font-size: 30px; margin-bottom: 20px; font-weight: bold; border-bottom: 2px solid #800000; padding-bottom: 10px; }
-        h2 { color: #333; font-size: 20px; margin-top: 30px; margin-bottom: 15px; font-weight: bold; }
-        p { font-size: 17px; text-align: justify; margin-bottom: 20px; }
-        ul { font-size: 17px; margin-bottom: 20px; line-height: 1.6; }
-        
-        /* Light Gray Footer */
-        footer { background-color: #f1f1f1; padding: 30px; display: flex; justify-content: space-between; font-size: 13px; margin-top: auto; border-top: 1px solid #ddd; font-family: Arial, sans-serif; text-align: left; }
-        .footer-col { width: 30%; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research | Vishabjeet Singh · IIT Delhi</title>
+  <meta name="description" content="Research areas, current projects, and collaborators of Vishabjeet Singh at IIT Delhi: SPH, Total Lagrangian SPH, fourth-order phase-field fracture, crystal plasticity, and parallel computing.">
+  <meta name="theme-color" content="#7a1f2b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
+  <a href="#main" class="skip-link">Skip to content</a>
 
-    <!-- Navigation Bar -->
-<nav>
-    <div class="nav-brand">Vishabjeet Singh @ IIT Delhi</div>
-    <div>
-        <a href="index.html">Home</a>
-        <a href="research.html">Research</a>
-        <a href="publications.html">Publications</a>
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">
+        <span class="brand-monogram" aria-hidden="true">VS</span>
+        <span class="brand-text">
+          <span>Vishabjeet Singh</span>
+          <span class="brand-sub">IIT Delhi · Applied Mechanics</span>
+        </span>
+      </a>
+
+      <div class="nav-controls">
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="research.html" class="active" aria-current="page">Research</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="code.html">Code</a></li>
+          </ul>
+        </nav>
+
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to dark mode"></button>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+        </button>
+      </div>
     </div>
-</nav>
+  </header>
 
-    <!-- Main Content -->
+  <main id="main">
+    <section class="page-header">
+      <div class="container">
+        <div class="section-kicker">Research Overview</div>
+        <h1 class="page-title">Computational Mechanics &amp; Particle Methods</h1>
+        <p class="page-lead">
+          My doctoral research in the Department of Applied Mechanics at IIT Delhi advances meshless numerical frameworks to accurately model complex material behaviors, finite deformations, and dynamic failure mechanisms.
+        </p>
+      </div>
+    </section>
+
+    <!-- Core Research Areas -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Core Themes</div>
+            <h2 class="section-title">Research Pillars</h2>
+          </div>
+        </div>
+
+        <div class="card-grid card-grid-2">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="12" cy="12" r="2.5"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="m7.5 7.5 3 3"/><path d="m16.5 7.5-3 3"/><path d="m7.5 16.5 3-3"/><path d="m16.5 16.5-3-3"/></svg>
+            </div>
+            <h3 class="card-title">Smoothed Particle Hydrodynamics (SPH)</h3>
+            <p class="card-text">Developing and optimizing mesh-free methods for large deformation, impact, hydrodynamic loading, and brittle fracture problems without the mesh-distortion limitations of conventional grid-based solvers.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="m3.27 6.96 8.73 5.05 8.73-5.05"/><path d="M12 22.08V12"/></svg>
+            </div>
+            <h3 class="card-title">Total Lagrangian SPH (TLSPH)</h3>
+            <p class="card-text">Enhancing theoretical formulations and numerical stability for solid mechanics applications—preventing tensile instability and preserving accuracy across large finite deformations.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3 class="card-title">Fourth-Order Phase-Field Fracture</h3>
+            <p class="card-text">Implementing higher-order and algebraic phase-field models integrated with both Eulerian SPH and Total Lagrangian SPH to capture dynamic brittle fracture and crack propagation in functionally graded materials (FGMs).</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+            </div>
+            <h3 class="card-title">Crystal Plasticity</h3>
+            <p class="card-text">Modeling and analysis of crystal plasticity within a Total Lagrangian SPH framework for finite deformation, addressing staggered coupling schemes and first Piola-Kirchhoff (PK1) stress formulations.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Current Project Highlight -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Ongoing Work</div>
+            <h2 class="section-title">Featured Research Directions</h2>
+          </div>
+          <a href="publications.html" class="section-link">See published papers →</a>
+        </div>
+
+        <div class="highlight-box" style="margin-bottom: 20px;">
+          <h3>Crystal Plasticity with Total Lagrangian SPH for Finite Deformation</h3>
+          <p>
+            This ongoing line of work addresses fundamental challenges in utilizing staggered schemes for complex continuum mechanics formulations, heavily leveraging biharmonic operators and first Piola-Kirchhoff (PK1) stress tensors to ensure numerical accuracy and stability under finite deformation.
+          </p>
+        </div>
+
+        <div class="highlight-box">
+          <h3>High-Performance Parallel Solvers in C (OpenMP)</h3>
+          <p>
+            Alongside theoretical model development, I build and optimize parallel particle-method algorithms in C using OpenMP to accelerate large-scale 2D and 3D continuum mechanics and fracture simulations.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collaborators -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Network</div>
+            <h2 class="section-title">Research Collaborators</h2>
+            <p class="section-lead">Co-authors across computational mechanics, fracture, and geotechnical engineering.</p>
+          </div>
+        </div>
+
+        <div class="collab-grid">
+          <div class="collab-card">
+            <p class="collab-name">Md. Rushdie Ibne Islam</p>
+            <p class="collab-aff">IIT Kharagpur</p>
+          </div>
+          <div class="collab-card">
+            <p class="collab-name">Chong Peng</p>
+            <p class="collab-aff">Professor, Southeast University</p>
+          </div>
+          <div class="collab-card">
+            <p class="collab-name">Jean-Michel Bergheau</p>
+            <p class="collab-aff">Ecole Centrale de Lyon</p>
+          </div>
+          <div class="collab-card">
+            <p class="collab-name">Riya Bhowmik</p>
+            <p class="collab-aff">Associate Professor, IIT Jammu</p>
+          </div>
+          <div class="collab-card">
+            <p class="collab-name">Yasar Beg</p>
+            <p class="collab-aff">IIT Delhi</p>
+          </div>
+          <div class="collab-card">
+            <p class="collab-name">Saroj Kundu</p>
+            <p class="collab-aff">University of Newcastle, Australia</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
     <div class="container">
-        <h1>Research Overview</h1>
-        
-        <p>My doctoral research in the Department of Applied Mechanics at IIT Delhi focuses on advancing computational mechanics frameworks to accurately model complex material behaviors, finite deformations, and failure mechanisms.</p>
-        
-        <h2>Core Research Areas</h2>
-        <ul>
-            <li><strong>Smoothed Particle Hydrodynamics (SPH):</strong> Developing and optimizing mesh-free methods for large deformation and fracture problems.</li>
-            <li><strong>Total Lagrangian SPH (TLSPH):</strong> Enhancing theoretical formulations and numerical stability for solid mechanics applications.</li>
-            <li><strong>Crystal Plasticity:</strong> Modeling and analysis of crystal plasticity within a TLSPH framework for finite deformation.</li>
-            <li><strong>Fracture Mechanics:</strong> Implementing fourth-order phase-field integrated Eulerian SPH to model dynamic brittle fracture.</li>
-            <li><strong>High-Performance Computing:</strong> Writing intensive parallel algorithms in C using OpenMP to accelerate complex continuum mechanics simulations.</li>
-        </ul>
-
-        <h2>Current Projects</h2>
-        <p>I am currently finalizing my manuscript, <em>"Crystal Plasticity with Total Lagrangian SPH Framework for Finite Deformation"</em>, which I will be presenting at the WCCM-ECCOMAS 2026 conference in Munich. This work addresses fundamental challenges in utilizing staggered schemes for complex continuum mechanics formulations, heavily leveraging biharmonic operators and first Piola-Kirchhoff (PK1) stress tensors to ensure numerical accuracy and stability.</p>
-    </div>
-
-    <!-- Footer -->
-    <footer>
-        <div class="footer-col">
-            <strong>Office:</strong><br>
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-heading">Office</h3>
+          <p class="footer-text">
             Block IV, 3rd Floor, RS 4<br>
             Department of Applied Mechanics<br>
             Indian Institute of Technology Delhi<br>
             New Delhi 110016, India
+          </p>
         </div>
-        <div class="footer-col">
-            <strong>Contact:</strong><br>
-            Email: amz238675@iitd.ac.in<br>
-        </div>
-    </footer>
 
+        <div>
+          <h3 class="footer-heading">Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="research.html">Research</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="code.html">Code &amp; Computing</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Connect</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:amz238675@iitd.ac.in">amz238675@iitd.ac.in</a></li>
+            <li><a href="https://scholar.google.com/citations?hl=en&amp;user=kxF9kTQAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a></li>
+            <li><a href="https://www.linkedin.com/in/vishabjeet-singh-148235223/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://github.com/vishabjeetsingh" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Vishabjeet Singh · IIT Delhi</span>
+        <span>Computational Mechanics &amp; Particle Methods</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
